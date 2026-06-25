@@ -1,0 +1,206 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f8;
+    color: #1f2d3d;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.container-narrow {
+    max-width: 600px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+header h1 {
+    font-size: 26px;
+    color: #1f3b57;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: #1f3b57;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #16293f;
+}
+
+.btn-secondary {
+    background: #e2e8f0;
+    color: #1f2d3d;
+}
+
+/* Summary cards */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.card-number {
+    display: block;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f3b57;
+}
+
+.card-label {
+    display: block;
+    font-size: 13px;
+    color: #6b7785;
+    margin-top: 4px;
+}
+
+/* Filter bar */
+.filter-bar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-pill {
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: #fff;
+    border: 1px solid #d8dee5;
+    color: #1f2d3d;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.filter-pill.active {
+    background: #1f3b57;
+    color: #fff;
+    border-color: #1f3b57;
+}
+
+/* Table */
+.app-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.app-table th, .app-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #eef1f4;
+    font-size: 14px;
+}
+
+.app-table th {
+    background: #f8fafc;
+    color: #6b7785;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.notes-cell {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #6b7785;
+}
+
+/* Status badges */
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-applied { background: #e0ecff; color: #1d4ed8; }
+.status-interview { background: #fef3c7; color: #b45309; }
+.status-offer { background: #dcfce7; color: #15803d; }
+.status-rejected { background: #fee2e2; color: #b91c1c; }
+.status-no-response { background: #eef1f4; color: #6b7785; }
+
+/* Actions */
+.actions-cell .btn-icon {
+    font-size: 13px;
+    color: #1f3b57;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.btn-danger {
+    color: #b91c1c !important;
+}
+
+/* Form */
+.app-form {
+    background: #fff;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.app-form label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #1f2d3d;
+}
+
+.app-form input, .app-form select, .app-form textarea {
+    padding: 10px;
+    border: 1px solid #d8dee5;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.app-form button {
+    margin-top: 18px;
+}
